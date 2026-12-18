@@ -1,0 +1,1 @@
+document.getElementById("themeToggle").addEventListener("click",()=>{document.body.classList.toggle("dark");const dark=document.body.classList.contains("dark");document.getElementById("themeToggle").textContent=dark?"☀":"☾";});document.getElementById("year").textContent=new Date().getFullYear();
